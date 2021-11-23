@@ -1,0 +1,1 @@
+# ThingWorx configuration for OKTA
